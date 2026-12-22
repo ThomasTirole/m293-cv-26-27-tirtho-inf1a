@@ -1,4 +1,43 @@
-/* vast-shadow-regular - latin */
+:root {
+    --couleur-principale: #1d4e89;
+    --couleur-fond: rgba(29, 78, 137, 0.1);
+    --couleur-lien: midnightblue;
+    --couleur-header-footer: bisque;
+}
+
+/* montserrat-regular - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/montserrat-v31-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* montserrat-italic - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: italic;
+    font-weight: 400;
+    src: url('../fonts/montserrat-v31-latin-italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* montserrat-700 - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/montserrat-v31-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* montserrat-700italic - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Montserrat';
+    font-style: italic;
+    font-weight: 700;
+    src: url('../fonts/montserrat-v31-latin-700italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
 *,
 *::before,
 *::after {
@@ -8,9 +47,9 @@
 body {
     font-family: system-ui, sans-serif;
     font-size: 1.125rem;
-    line-height: 1.5;
+    line-height: 1.75;
     color: darkslategray;
-    background-color: whitesmoke;
+    background-color: var(--couleur-fond);
 }
 
 img {
@@ -20,9 +59,48 @@ img {
 }
 
 a {
-    color: steelblue;
+    color: var(--couleur-lien);
 }
 
 a:hover {
-    color: midnightblue;
+    color: orangered;
+}
+
+h1, h2 {
+    font-family: 'Montserrat', system-ui, sans-serif;
+    color: var(--couleur-principale);
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 400;
+    font-style: italic;
+    text-transform: uppercase;
+}
+
+header, footer {
+    background-color: var(--couleur-header-footer);
+}
+
+.intro {
+    text-align: center;
+}
+
+nav a {
+    color: darkmagenta;
+    text-decoration: none;
+
+}
+
+nav a:hover {
+    color: darkred;
+    text-decoration: underline;
+}
+
+.photo {
+    max-width: 200px;
 }
